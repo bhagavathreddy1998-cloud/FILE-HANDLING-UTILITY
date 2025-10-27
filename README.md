@@ -11,3 +11,7 @@
 #DURATION*: 4 WEEKS
 
 #MENTOR*: NEELA SANTHOSH KUMAR
+
+#OUTPUT*:
+
+<img width="1546" height="1020" alt="Image" src="https://github.com/user-attachments/assets/14f3542d-9511-43ce-b66c-136dc5764176" />
